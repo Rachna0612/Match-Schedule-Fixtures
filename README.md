@@ -150,38 +150,3 @@ Saves to:
 
 tournament.dat
 
-🧩 Concepts Used
-
-This project demonstrates:
-
-ArrayList manipulation
-
-Scheduling algorithms (Round Robin rotation)
-
-Sorting (for knockout seeding)
-
-Randomized match outcomes
-
-Serialization
-
-Input validation
-
-Clean object-oriented coding
-
-Menu-driven switch logic
-
-Data modeling (Team, Match)
-
-Perfect for:
-
-Java learning
-
-DSA understanding
-
-College project
-
-Company selection
-
-Resume portfolio
-
-Interview demonstration
